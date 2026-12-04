@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2e2e38"/>
+
+  <!-- Rocket body -->
+  <path
+    d="M25 39 C20 25 33 12 49 11 C50 27 40 40 25 39Z"
+    fill="#ffe600"
+  />
+
+  <!-- Rocket fins -->
+  <path
+    d="M25 27 L16 29 L11 42 L25 39Z
+       M37 38 L35 48 L22 53 L25 39Z"
+    fill="#ffe600"
+  />
+
+  <!-- Rocket window -->
+  <circle cx="37" cy="24" r="5" fill="#2e2e38"/>
+
+  <!-- Rocket flame -->
+  <path d="M19 43 L11 53 L21 48Z" fill="#ffe600"/>
+</svg>
